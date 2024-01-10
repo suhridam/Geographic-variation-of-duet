@@ -113,7 +113,7 @@ pair.param <- pair.param[!is.na(pair.param$Pair.no.), ]
 
 
 colnames(pair.param)
-x<- pair.param[,-c(1,2,3,17,18,19)]
+x<- pair.param[,-c(1,2,3,17,18,19,22,23)]
 str(x)
 xn<-scale(x)
 correlation<- cor(xn)
@@ -186,25 +186,23 @@ heatmap(x = correlation, col = palette, symm = T, Rowv = NULL)
 ########running Linear Mixed Eeefects model########
 
 ####domband###
-shapiro.test((duet.param.1$dfrange))
-bestNormalize::boxcox(duet.param.1$dfrange)
-e1071::skewness(duet.param.1$dfrange)
-e1071::kurtosis(duet.param.1$dfrange)
 library(simr)
 library(emmeans)
 library(lme4)
 library(sjPlot)
 library(bestNormalize)
+shapiro.test((duet.param.1$dfrange))
+bestNormalize::boxcox(duet.param.1$dfrange)
+e1071::skewness(duet.param.1$dfrange)
+e1071::kurtosis(duet.param.1$dfrange)
 bctran <- make.tran("boxcox", 0.18)
 dom.band <- lme4::lmer(bctran$linkfun(dfrange) ~ State + (1|Pair.no.), data = duet.param.1)
 ref_grid(dom.band)
 summary(dom.band)
-plot_model(dom.band, type = "diag")
 plot_model(dom.band, type = "pred")
 
 # Obtain back-transformed LS means:    
 em_band <- emmeans(dom.band, ~ State, type = "response")
-
 em_band2 = update(em_band,tran=make.tran('boxcox', p = 0.18))
 band <- as.data.frame(em_band2)
 emmeans(em_band2, "State")
@@ -234,17 +232,14 @@ bctranmf <- make.tran("boxcox", 1.44)
 min.freq <- lme4::lmer(bctranmf$linkfun(mindom) ~ State + (1|Pair.no.), data = duet.param.1)
 ref_grid(min.freq)
 summary(min.freq)
-plot_model(min.freq, type = "diag")
 plot_model(min.freq, type = "pred")
 #powerSim(min.freq)
 performance::r2_nakagawa(min.freq, by_group = FALSE, tolerance = 1e-05)
 # Obtain back-transformed LS means:    
 em_mf <- emmeans(min.freq, ~ State, type = "response")
-
 em_mf2 = update(em_mf,tran=make.tran('boxcox', p = 1.44))
 minfreq <- as.data.frame(em_mf2)
 minfreqef<- as.data.frame(emmeans::eff_size(em_mf, sigma = sigma(min.freq), edf = df.residual(min.freq)))
-pairs(em_mf2)
 plot.minf<- plot(em_mf2,comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                  color=c("black","grey20",""))+ theme(axis.title.x=element_blank(),
                                                       axis.text.x=element_blank(),
@@ -259,7 +254,6 @@ sfm <- lme4::lmer(bctransfm$linkfun(sfm) ~ State + (1|Pair.no.), data = duet.par
 ref_grid(sfm)
 summary(sfm)
 em_sfm <- emmeans(sfm, ~ State, type = "response")
-plot_model(sfm, type = "diag")
 plot_model(sfm, type = "pred")
 #powerSim(sfm)
 # Obtain back-transformed LS means:    
@@ -267,7 +261,6 @@ em_sfm <- emmeans(sfm, ~ State, type = "response")
 em_sfm2 = update(em_sfm,tran=make.tran('boxcox', p = 0.68))
 sf <- as.data.frame(em_sfm2)
 sfef<- as.data.frame(emmeans::eff_size(em_sfm2, sigma = sigma(sfm), edf = df.residual(sfm)))
-pairs(em_sfm2)
 performance::r2_nakagawa(sfm, by_group = FALSE, tolerance = 1e-05)
 plot.sfm<-plot(em_sfm2,comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                color=c("black","grey20",""))+ theme(axis.title.x=element_blank(),
@@ -282,9 +275,8 @@ shapiro.test(log(duet.param.1$song.duration))
 dur <- lme4::lmer(log(song.duration) ~ State + (1|Pair.no.), data = duet.param.1)
 ref_grid(dur)
 summary(dur)
-sjPlot::plot_model(dur, type = "diag")
 sjPlot::plot_model(dur, type = "pred")
-powerSim(dur)
+#powerSim(dur)
 performance::r2_nakagawa(dur, by_group = FALSE, tolerance = 1e-05)
 # Obtain back-transformed LS means:    
 em_dur <- emmeans(dur, ~ State, type = "response")
@@ -337,10 +329,7 @@ performance::r2_nakagawa(modindx, by_group = FALSE, tolerance = 1e-05)
 em_mod <- emmeans(modindx,~State,type = "response")
 modul<-as.data.frame(em_mod)
 modulef<- as.data.frame(emmeans::eff_size(em_mod, sigma = sigma(modindx), edf = df.residual(modindx)))
-sjPlot::plot_model(modindx, type = "diag")
 sjPlot::plot_model(modindx, type = "pred")
-
-sjPlot::tab_model(modindx, p.kr = TRUE)
 mmeans<- rbind(band,minfreq,duration,coor,sf,modul)
 mmeansef<- rbind(bandef,minfreqef,durationef,cooref,sfef,modulef)
 write.csv(mmeans, file = "marginalmeans.csv")
@@ -606,10 +595,9 @@ library(simr)
 
 #####flatness########
 ##female
-bestNormalize::bestNormalize(duet.param.f$sfm)
+bestNormalize::boxcox(duet.param.f$sfm)
 bcsfmf <- make.tran("boxcox", 0.68)
 sfm.f <- lmer(bcsfmf$linkfun(sfm) ~ State + (1|Pair.no.), data = duet.param.f)
-plot_model(sfm.f, type = "diag")
 plot_model(sfm.f, type = "pred")
 #powerSim(sfm.f)
 # Obtain back-transformed LS means:    
@@ -623,13 +611,11 @@ plot.sfmf<- plot(em_sfmf2, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                                                       panel.background = element_rect(fill = 'grey92', colour = 'grey80'))+scale_x_continuous(breaks = seq(0,0.5,by = 0.05))
 summary(em_sfmf2)
 emmeans::eff_size(em_sfmf2, sigma = sigma(sfm.f), edf = df.residual(sfm.f))
-contrast(em_sfmf2)
 
 ##male
 bestNormalize::boxcox(duet.param.m$sfm)
 bcsfmf <- make.tran("boxcox", 0.68)
 sfm.m <- lmer(bcsfmf$linkfun(sfm) ~ State + (1|Pair.no.), data = duet.param.m)
-plot_model(sfm.m, type = "diag")
 plot_model(sfm.m, type = "pred")
 #powerSim(sfm.m)
 # Obtain back-transformed LS means:    
@@ -638,7 +624,6 @@ em_sfmm <- emmeans(sfm.m, ~ State, type = "response")
 em_sfmm2 = update(em_sfmm,tran=make.tran('boxcox', p = 0.68))
 summary(em_sfmm2)
 emmeans::eff_size(em_sfmm2, sigma = sigma(sfm.m), edf = df.residual(sfm.m))
-pairs(em_sfmm2)
 plot.sfmm<- plot(em_sfmm2, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                  color=c("black","grey20",""))+ theme(axis.title.x=element_blank(),
                                                       axis.text.x=element_blank(),
@@ -651,7 +636,6 @@ plot.sfmm<- plot(em_sfmm2, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
 bestNormalize::boxcox(duet.param.f$dfrange)
 bcbandf <- make.tran("boxcox", 0.23)
 dom.band.f <- lmer(bcbandf$linkfun(dfrange) ~ State + (1|Pair.no.), data = duet.param.f)
-plot_model(dom.band.f, type = "diag")
 plot_model(dom.band.f, type = "pred")
 #powerSim(dom.band.f)
 # Obtain back-transformed LS means:    
@@ -679,7 +663,6 @@ em_bandm <- emmeans(dom.band.m, ~ State, type = "response")
 em_bandm2 = update(em_bandm,tran=make.tran('boxcox', p = 0.2))
 summary(em_bandm2)
 emmeans::eff_size(em_bandm2, sigma = sigma(dom.band.m), edf = df.residual(dom.band.m))
-pairs(em_bandm2)
 plot.band.m<- plot(em_bandm2, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                    color=c("black","grey20"))+ theme(axis.title.x=element_blank(),
                                                      axis.text.x=element_blank(),
@@ -741,7 +724,6 @@ bcmff <- make.tran("boxcox", 1.33)
 min.f <- lmer(bcmff$linkfun(mindom) ~ State + (1|Pair.no.), data = duet.param.f)
 ref_grid(min.f)
 summary(min.f)
-#plot_model(min.f, type = "diag")
 plot_model(min.f, type = "pred")
 #powerSim(min.f)
 # Obtain back-transformed LS means:    
@@ -750,7 +732,6 @@ em_mff <- emmeans(min.f, ~ State, type = "response")
 em_mff2 = update(em_mff,tran=make.tran('boxcox', p = 1.33))
 summary(em_mff2)
 emmeans::eff_size(em_mff2, sigma = sigma(min.f), edf = df.residual(min.f))
-pairs(em_mff2)
 plot.minf.f<-plot(em_mff2, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                   color=c("black","grey20",""))+ theme(axis.title.x=element_blank(),
                                                        axis.text.x=element_blank(),
@@ -765,7 +746,6 @@ bcmfm <- make.tran("boxcox", 0.7)
 min.m <- lmer(bcmfm$linkfun(mindom) ~ State + (1|Pair.no.), data = duet.param.m)
 ref_grid(min.m)
 summary(min.m)
-#plot_model(min.m, type = "diag")
 plot_model(min.m, type = "pred")
 powerSim(min.m)
 # Obtain back-transformed LS means:    
@@ -774,7 +754,6 @@ em_mfm <- emmeans(min.m, ~ State, type = "response")
 em_mfm2 = update(em_mfm,tran=make.tran('boxcox', p = 0.7))
 summary(em_mfm2)
 emmeans::eff_size(em_mfm2, sigma = sigma(min.m), edf = df.residual(min.m))
-pairs(em_mfm2)
 plot.minf.m<-plot(em_mfm2, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                   color=c("black","grey20",""))+ theme(axis.title.x=element_blank(),
                                                        axis.text.x=element_blank(),
@@ -802,7 +781,7 @@ mf_duo <-notemain1 %>% filter(sound.files=="up_em5_em5p1_edt.wav") %>%
 ##"#2F4F4F", "#778899"###grey
 
 mf_duo+theme_minimal(
-  base_size = 0,
+  base_size = 1,
   base_family = "serif")+xlim(0,13)+ theme(legend.position = "none")
 
 ggsave(
@@ -873,7 +852,6 @@ pair.param.intro$grid<-as.factor(pair.param.intro$grid)
 
 fit <- lm(pair.param.intro$notes~pair.param.intro$state)
 summary(fit)
-sjPlot::plot_model(fit, type = "eff")
 ggplot(pair.param.intro, aes(x = state, y = notes)) + 
   geom_point() +
   stat_smooth(method = "lm", col = "red")
@@ -1001,7 +979,6 @@ bcinband <- make.tran("boxcox", 0.45)
 dom.band.intro <- lmer(bcinband$linkfun(dfrange) ~ State + (1|Pair.no.), data = duet.param.intro)
 ref_grid(dom.band.intro)
 summary(dom.band.intro)
-#plot_model(dom.band.intro, type = "diag")
 plot_model(dom.band.intro, type = "pred")
 #powerSim(dom.band.intro)
 # Obtain back-transformed LS means:    
@@ -1024,7 +1001,6 @@ bestNormalize::bestNormalize(duet.param.trill$dfrange)
 dom.band.trill <- lmer(log(dfrange) ~ State + (1|Pair.no.), data = duet.param.trill)
 ref_grid(dom.band.trill)
 summary(dom.band.trill)
-#plot_model(dom.band.trill, type = "diag")
 plot_model(dom.band.trill, type = "pred")
 #powerSim(dom.band.trill)
 # Obtain back-transformed LS means:    
@@ -1059,7 +1035,6 @@ em_band.syl <- emmeans(dom.band.syl, ~ State, type = "response")
 em_band2.syl = update(em_band.syl,tran=make.tran('boxcox', p = 0.26))
 summary(em_band2.syl)
 emmeans::eff_size(em_band2.syl, sigma = sigma(dom.band.syl), edf = df.residual(dom.band.syl))
-pairs(em_band2.syl)
 contrast(regrid(em_band2.syl))
 plot.band.s<-plot(em_band2.syl, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                   color=c("black","grey20"))+ theme(axis.title.x=element_blank(),
@@ -1078,7 +1053,6 @@ bc.intro.sfm <- make.tran("boxcox", 0.67)
 sfm.intro <- lmer(bc.intro.sfm$linkfun(sfm) ~ State + (1|Pair.no.), data = duet.param.intro)
 ref_grid(sfm.intro)
 summary(sfm.intro)
-#plot_model(sfm.intro, type = "diag")
 plot_model(sfm.intro, type = "pred")
 #powerSim(sfm.intro)
 # Obtain back-transformed LS means:    
@@ -1104,12 +1078,10 @@ bc.trill.sfm <- make.tran("boxcox", 0.61)
 sfm.trill <- lmer(bc.trill.sfm$linkfun(sfm) ~ State + (1|Pair.no.), data = duet.param.trill)
 ref_grid(sfm.trill)
 summary(sfm.trill)
-#plot_model(sfm.trill, type = "diag")
 plot_model(sfm.trill, type = "pred")
 #powerSim(sfm.trill)
 # Obtain back-transformed LS means:    
 em_sfm.trill <- emmeans(sfm.trill, ~ State, type = "response")
-
 em_sfm2.trill = update(em_sfm.trill,tran=make.tran('boxcox', p = 0.61))
 summary(em_sfm2.trill)
 emmeans::eff_size(em_sfm2.trill, sigma = sigma(sfm.trill), edf = df.residual(sfm.trill))
@@ -1129,7 +1101,6 @@ bc.syl.sfm <- make.tran("boxcox", 0.67)
 sfm.syl <- lmer(bc.syl.sfm$linkfun(sfm) ~ State + (1|Pair.no.), data = duet.param.syl)
 ref_grid(sfm.syl)
 summary(sfm.syl)
-#plot_model(sfm.syl, type = "diag")
 plot_model(sfm.syl, type = "pred")
 #powerSim(sfm.syl)
 # Obtain back-transformed LS means:    
@@ -1153,7 +1124,6 @@ bestNormalize::bestNormalize(duet.param.intro$song.duration)
 dur.intro <- lmer(log(song.duration) ~ State + (1|Pair.no.), data = duet.param.intro)
 ref_grid(dur.intro)
 summary(dur.intro)
-#plot_model(dur.intro, type = "diag")
 plot_model(dur.intro, type = "pred")
 #powerSim(dur.intro)
 # Obtain back-transformed LS means:    
@@ -1174,14 +1144,12 @@ bestNormalize::bestNormalize(duet.param.trill$song.duration)
 dur.trill <- lmer(log(song.duration) ~ State + (1|Pair.no.), data = duet.param.trill)
 ref_grid(dur.trill)
 summary(dur.trill)
-#plot_model(dur.trill, type = "diag")
 plot_model(dur.trill, type = "pred")
 #powerSim(dur.trill)
 # Obtain back-transformed LS means:    
 em_dur.trill <- emmeans(dur.trill, ~ State, type = "response")
 summary(em_dur.trill)
 emmeans::eff_size(em_dur.trill, sigma = sigma(dur.trill), edf = df.residual(dur.trill))
-pairs(regrid(em_dur.trill))
 plot.dur.t<-plot(em_dur.trill, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                  color=c("black","grey20",""))+ theme(axis.title.x=element_blank(),
                                                       axis.text.x=element_blank(),
@@ -1195,7 +1163,6 @@ bestNormalize::bestNormalize(duet.param.syl$song.duration)
 dur.syl <- lmer(log(song.duration) ~ State + (1|Pair.no.), data = duet.param.syl)
 ref_grid(dur.syl)
 summary(dur.syl)
-#plot_model(dur.syl, type = "diag")
 plot_model(dur.syl, type = "pred")
 #powerSim(dur.syl)
 # Obtain back-transformed LS means:    
@@ -1227,7 +1194,7 @@ emmeans::eff_size(em_cor.syl, sigma = sigma(cor.syl), edf = df.residual(cor.syl)
 sjPlot::plot_model(cor.syl, type = "pred")
 
 
-########for discussion: gap duration####
+########extra analysis using other varables:: gap duration####
 shapiro.test((duet.param.trill$gap.duration))
 bestNormalize::yeojohnson(duet.param.trill$gap.duration)
 gap.trill<- lmerTest::lmer((gap.duration) ~ State + (1|Pair.no.), data = duet.param.trill)
@@ -1249,7 +1216,6 @@ bc.mf.intro <- make.tran("boxcox", 0.93)
 min.freq.intro <- lmer(bc.mf.intro$linkfun(mindom) ~ State + (1|Pair.no.), data = duet.param.intro)
 ref_grid(min.freq.intro)
 summary(min.freq.intro)
-#plot_model(min.freq.intro, type = "diag")
 plot_model(min.freq.intro, type = "pred")
 #powerSim(min.freq.intro)
 # Obtain back-transformed LS means:    
@@ -1257,7 +1223,6 @@ em_mf.intro <- emmeans(min.freq.intro, ~ State, type = "response")
 em_mf2.intro = update(em_mf.intro,tran=make.tran('boxcox', p = 0.93))
 summary(em_mf2.intro)
 emmeans::eff_size(em_mf2.intro, sigma = sigma(min.freq.intro), edf = df.residual(min.freq.intro))
-pairs(em_mf2.intro)
 plot.minf.i<-plot(em_mf2.intro, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                   color=c("black","grey20",""))+ theme(axis.title.x=element_blank(),
                                                        axis.text.x=element_blank(),
@@ -1271,7 +1236,6 @@ bc.mf.trill <- make.tran("boxcox", 0.7)
 min.freq.trill <- lmer(bc.mf.trill$linkfun(mindom) ~ State + (1|Pair.no.), data = duet.param.trill)
 ref_grid(min.freq.trill)
 summary(min.freq.trill)
-#plot_model(min.freq.trill, type = "diag")
 plot_model(min.freq.trill, type = "pred")
 #powerSim(min.freq.trill)
 # Obtain back-transformed LS means:    
@@ -1279,7 +1243,6 @@ em_mf.trill <- emmeans(min.freq.trill, ~ State, type = "response")
 em_mf2.trill = update(em_mf.trill,tran=make.tran('boxcox', p = 0.7))
 summary(em_mf2.trill)
 emmeans::eff_size(em_mf2.trill, sigma = sigma(min.freq.trill), edf = df.residual(min.freq.trill))
-pairs(em_mf2.trill)
 plot.minf.t<-plot(em_mf2.trill, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                   color=c("black","grey20",""))+ theme(axis.title.x=element_blank(),
                                                        axis.text.x=element_blank(),
@@ -1288,12 +1251,10 @@ plot.minf.t<-plot(em_mf2.trill, comparisons = F, alpha = 0.05, horizontal=F,xlab
 ##syl
 shapiro.test(log(duet.param.syl$mindom))
 bestNormalize::boxcox(duet.param.syl$mindom)
-
 bc.mf.syl <- make.tran("boxcox", 1.33)
 min.freq.syl <- lmer(bc.mf.syl$linkfun(mindom) ~ State + (1|Pair.no.), data = duet.param.syl)
 ref_grid(min.freq.syl)
 summary(min.freq.syl)
-#plot_model(min.freq.syl, type = "diag")
 plot_model(min.freq.syl, type = "pred")
 #powerSim(min.freq.syl)
 # Obtain back-transformed LS means:    
@@ -1301,7 +1262,6 @@ em_mf.syl <- emmeans(min.freq.syl, ~ State, type = "response")
 em_mf2.syl = update(em_mf.syl,tran=make.tran('boxcox', p = 1.33))
 summary(em_mf2.syl)
 emmeans::eff_size(em_mf2.syl, sigma = sigma(min.freq.syl), edf = df.residual(min.freq.syl))
-pairs(em_mf2.syl)
 plot.minf.s<-plot(em_mf2.syl, comparisons = F, alpha = 0.05, horizontal=F,xlab="",
                   color=c("black","grey20",""))+ theme(axis.title.x=element_blank(),
                                                        axis.text.x=element_blank(),
@@ -1349,8 +1309,8 @@ ggarrange(s1,s2,s3,s4,p1,p2,p3,p4,q1,q2,q3,q4,r1,r2,r3,r4,t1,t2,t3,t4,u1,u2,u3,u
           labels = "",          
           ncol = 4, nrow = 6)
 
-sjPlot::tab_model(dur.intro,min.intro,sfm.intro,dom.band.intro, dur.trill, min.trill,
-                  sfm.trill,dom.band.trill,dur.syl,min.syl,sfm.syl, dom.band.syl, cor.syl,p.val = "kr")
+sjPlot::tab_model(dur.intro,min.freq.intro,sfm.intro,dom.band.intro, dur.trill, min.freq.trill,
+                  sfm.trill,dom.band.trill,dur.syl,min.freq.syl,sfm.syl, dom.band.syl, cor.syl,p.val = "kr")
 
 
 
@@ -1427,7 +1387,7 @@ colnames(xc_dist) <- est$Pair.no.
 rownames(xc_dist) <- est$Pair.no.
 
 jpeg('cc_network.jpeg', width=4000, height=2800, unit='px', res = 600)
-qgraph(cc_new, graph = "cor",layout = "spring",palette = "colorblind", groups = est$State, labels = F,vsize=3, edge.label.cex = 1,legend.cex= 0.75)
+qgraph::qgraph(cc_new, graph = "cor",layout = "spring",palette = "colorblind", groups = est$State, labels = F,vsize=3, edge.label.cex = 1,legend.cex= 0.75)
 dev.off()
 
 ###Running DTW on dominant frequency####
@@ -1439,7 +1399,7 @@ dfc_new_2 <- freq_DTW(X = est, type = "dominant", wl = 512, wl.freq = 512, col.a
                       open.end = FALSE, scale = TRUE, frange.detec = FALSE,  fsmooth = 0.1, 
                       adjust.wl = TRUE, res = 200, propwidth = F)
 
-qgraph::qgraph((dfc_new_2), palette = "colorblind", groups = est$State, layout = "spring", labels = T,vsize=3, edge.label.cex = 1,legend.cex= 0.75)
+#qgraph::qgraph((dfc_new_2), palette = "colorblind", groups = est$State, layout = "spring", labels = T,vsize=3, edge.label.cex = 1,legend.cex= 0.75)
 
 library(dplyr)
 #########converting data into a string###########
@@ -1456,7 +1416,7 @@ rownames(string.dist_new) <- seqdf1$Pair.no.
 hcnew <- hclust(as.dist(string.dist_new))
 plot(hcnew, hang = -1, cex = 0.6)
 rect.hclust(hcnew,k=3)
-qgraph::qgraph(as.dist(string.dist_new), layout = "spring",palette = "colorblind", groups = est$State, labels = T,vsize=3, edge.label.cex = 1,legend.cex= 0.75)
+#qgraph::qgraph(as.dist(string.dist_new), layout = "spring",palette = "colorblind", groups = est$State, labels = T,vsize=3, edge.label.cex = 1,legend.cex= 0.75)
 
 
 ######creating distance matrix based on locations###
