@@ -1,0 +1,216 @@
+,sound.files,sing.event,State,district,grid,latitude,longitude,No..of.playback,Closest.playback.distance,No..of.duets,Pair.no.,Date,Start.Time,End.time,Wav.file.name.raw,Recording.quality
+1,Guj_a09_a09g1_a_1_edt.wav,Guj_a09_a09g1_a_1_edt.wav,Gujarat,Anand,a09,22.50543,72.49153,NA,NA,1,a09g1_a_1,23-09-2019,08:15,NA,Guj_A09_a09g1_a_1_raw_20190923.wav,2
+2,Guj_a09_a09p1_a_1_edt.wav,Guj_a09_a09p1_a_1_edt.wav,Gujarat,Anand,a09,22.56214,72.47759,NA,NA,2,a09p1_a_1,23-09-2019,09:06,NA,Guj_A09_a09p1_a_1_raw_20190923.wav: Guj_A09_a09p1_a_2_raw_20190923.wav,3
+3,Guj_A10_a10g2-1_edt.wav,Guj_A10_a10g2-1_edt.wav,Gujarat,Anand,a10,22.51953,72.5646,NA,NA,2,a10g2,23-09-2019,10:46,NA,Guj_A10_a10g1&a10g2_raw.wav & Guj_A10_a10g2-2_raw.wav,2
+4,Guj_a10_a10p1_a_1_edt.wav,Guj_a10_a10p1_a_1_edt.wav,Gujarat,Anand,a10,22.53976,72.53435,NA,NA,1,a10p1_a_1,23-09-2019,11:47,NA,Guj_A10_a10p1_a_1_raw_20190923.wav,5
+5,Guj_a10_a10p2_a_1_edt.wav,Guj_a10_a10p2_a_1_edt.wav,Gujarat,Anand,a10,22.53484,72.56692,NA,NA,1,a10p2_a_1,24-10-2019,18:05,NA,Guj_a10_a10p2_a_1_raw.wav,4
+6,Guj_a11_a11g4_1_edt.wav,Guj_a11_a11g4_1_edt.wav,Gujarat,Anand,a11,22.50738,72.70466,NA,NA,4,a11g4,26-09-2019,13:05,NA,"Guj_A11_a11g4-1,2,3_raw.wav & Guj_A11_a11g4-4_raw.wav",4
+7,Guj_a11_a11g4_2_edt.wav,Guj_a11_a11g4_2_edt.wav,Gujarat,Anand,a11,22.50738,72.70466,NA,NA,4,a11g4,26-09-2019,13:05,NA,"Guj_A11_a11g4-1,2,3_raw.wav & Guj_A11_a11g4-4_raw.wav",4
+8,Guj_a11_a11g4_3_edt.wav,Guj_a11_a11g4_3_edt.wav,Gujarat,Anand,a11,22.50738,72.70466,NA,NA,4,a11g4,26-09-2019,13:05,NA,"Guj_A11_a11g4-1,2,3_raw.wav & Guj_A11_a11g4-4_raw.wav",4
+9,Guj_a11_a11g4_4_edt.wav,Guj_a11_a11g4_4_edt.wav,Gujarat,Anand,a11,22.50738,72.70466,NA,NA,4,a11g4,26-09-2019,13:05,NA,"Guj_A11_a11g4-1,2,3_raw.wav & Guj_A11_a11g4-4_raw.wav",4
+10,Guj_a11_a11p1_a_1_edt.wav,Guj_a11_a11p1_a_1_edt.wav,Gujarat,Anand,a11,22.55203,72.67257,NA,NA,4,a11p1_a_1-4,22-10-2019,11:30,NA,Guj_A11_a11p1_a_1_raw.wav,5
+11,Guj_a11_a11p1_a_2_edt.wav,Guj_a11_a11p1_a_2_edt.wav,Gujarat,Anand,a11,22.55203,72.67257,NA,NA,4,a11p1_a_1-4,22-10-2019,11:30,NA,Guj_A11_a11p1_a_1_raw.wav,5
+12,Guj_a11_a11p1_a_3_edt.wav,Guj_a11_a11p1_a_3_edt.wav,Gujarat,Anand,a11,22.55203,72.67257,NA,NA,4,a11p1_a_1-4,22-10-2019,11:30,NA,Guj_A11_a11p1_a_1_raw.wav,5
+13,Guj_a11_a11p1_a_4_edt.wav,Guj_a11_a11p1_a_4_edt.wav,Gujarat,Anand,a11,22.55203,72.67257,NA,NA,4,a11p1_a_1-4,22-10-2019,11:30,NA,Guj_A11_a11p1_a_1_raw.wav,5
+14,Guj_a11_a11p2_a_1_edt.wav,Guj_a11_a11p2_a_1_edt.wav,Gujarat,Anand,a11,22.52328,72.67313,NA,NA,4,a11p2_a_1-4,22-10-2019,12:00,NA,Guj_A11_a11p2_a_1_raw.wav,5
+15,Guj_a11_a11p2_a_2_edt.wav,Guj_a11_a11p2_a_2_edt.wav,Gujarat,Anand,a11,22.52328,72.67313,NA,NA,4,a11p2_a_1-4,22-10-2019,12:00,NA,Guj_A11_a11p2_a_1_raw.wav,5
+16,Guj_a11_a11p2_a_3_edt.wav,Guj_a11_a11p2_a_3_edt.wav,Gujarat,Anand,a11,22.52328,72.67313,NA,NA,4,a11p2_a_1-4,22-10-2019,12:00,NA,Guj_A11_a11p2_a_1_raw.wav,5
+17,Guj_a11_a11p2_a_4_edt.wav,Guj_a11_a11p2_a_4_edt.wav,Gujarat,Anand,a11,22.52328,72.67313,NA,NA,4,a11p2_a_1-4,22-10-2019,12:00,NA,Guj_A11_a11p2_a_1_raw.wav,5
+18,Guj_a11_a11p2_a_5_edt.wav,Guj_a11_a11p2_a_5_edt.wav,Gujarat,Anand,a11,22.52345,72.67238,NA,50,1,a11p2_a_1-5,06-11-2019,08:40,NA,Guj_A11_a11p2_a_2_raw.wav,5
+19,Guj_a11_a11p3_a_1_edt.wav,Guj_a11_a11p3_a_1_edt.wav,Gujarat,Anand,a11,22.53202,72.70306,NA,60,1,a11p3_a_1,06-11-2019,08:16,NA,Guj_a11_a11p3_a_1_raw.wav,5
+20,Guj_a12_a12g1_a_1_edt.wav,Guj_a12_a12g1_a_1_edt.wav,Gujarat,Anand,a12,22.56098,72.78305,NA,NA,1,a12g1_a_1,22-10-2019,08:00,NA,Guj_A12_a12g1_a_1_raw.wav,2
+21,Guj_a20_a20g1_a_1_edt.wav,Guj_a20_a20g1_a_1_edt.wav,Gujarat,Anand,a20,22.4899,72.76325,NA,NA,5,a20g1_a_1-5,20-10-2019,17:31,NA,Guj_A20_a20g1_a_1_raw.wav; Guj_A20_a20g1_a_2_raw.wav,3
+22,Guj_a20_a20g1_a_2_edt.wav,Guj_a20_a20g1_a_2_edt.wav,Gujarat,Anand,a20,22.4899,72.76325,NA,NA,5,a20g1_a_1-5,20-10-2019,17:31,NA,Guj_A20_a20g1_a_1_raw.wav; Guj_A20_a20g1_a_2_raw.wav,3
+23,Guj_a20_a20g1_a_3_edt.wav,Guj_a20_a20g1_a_3_edt.wav,Gujarat,Anand,a20,22.4899,72.76325,NA,NA,5,a20g1_a_1-5,20-10-2019,17:31,NA,Guj_A20_a20g1_a_1_raw.wav; Guj_A20_a20g1_a_2_raw.wav,3
+24,Guj_a20_a20g1_a_4_edt.wav,Guj_a20_a20g1_a_4_edt.wav,Gujarat,Anand,a20,22.4899,72.76325,NA,NA,5,a20g1_a_1-5,20-10-2019,17:31,NA,Guj_A20_a20g1_a_1_raw.wav; Guj_A20_a20g1_a_2_raw.wav,3
+25,Guj_a21_a21g1_a_1_edt.wav,Guj_a21_a21g1_a_1_edt.wav,Gujarat,Anand,a21,22.46484,72.69143,NA,NA,1,a21g1_a_1,28-09-2019,12:29,NA,Guj_A21_a21g1_a_1_raw.wav,4
+26,Guj_a21_a21g1_edt.wav,Guj_a21_a21g1_edt.wav,Gujarat,Anand,a21,22.53574,72.79978,NA,NA,1,a21g1,14-10-2019,17:35,NA,Guj_a21_a21g1_raw.wav,5
+27,Guj_a21_a21p1_1_edt.wav,Guj_a21_a21p1_1_edt.wav,Gujarat,Anand,a21,22.49094,72.68612,NA,NA,3,a21p1,30-10-2019,17:10,NA,Guj_a21_a21p1_1-3_raw.wav,3
+28,Guj_a21_a21p1_2_edt.wav,Guj_a21_a21p1_2_edt.wav,Gujarat,Anand,a21,22.49094,72.68612,NA,NA,3,a21p1,30-10-2019,17:10,NA,Guj_a21_a21p1_1-3_raw.wav,3
+29,Guj_a21_a21p1_3_edt.wav,Guj_a21_a21p1_3_edt.wav,Gujarat,Anand,a21,22.49094,72.68612,NA,NA,3,a21p1,30-10-2019,17:10,NA,Guj_a21_a21p1_1-3_raw.wav,3
+30,Guj_a21_a21p1_a_3_edt_nat.wav,Guj_a21_a21p1_a_3_edt_nat.wav,Gujarat,Anand,a21,22.49229,72.69014,NA,NA,4,a21p1_a_1-4,30-10-2019,17:36,NA,Guj_a21_a21p1_a_1_raw.wav; Guj_a21_a21p1_a_2-3_raw.wav; Guj_a21_a21p1_a_4_raw.wav,4
+31,Guj_a21_a21p1_a_4_edt_nat.wav,Guj_a21_a21p1_a_4_edt_nat.wav,Gujarat,Anand,a21,22.49229,72.69014,NA,NA,4,a21p1_a_1-4,30-10-2019,17:36,NA,Guj_a21_a21p1_a_1_raw.wav; Guj_a21_a21p1_a_2-3_raw.wav; Guj_a21_a21p1_a_4_raw.wav,4
+32,Guj_a21_a21p1_a_5_edt_nat.wav,Guj_a21_a21p1_a_5_edt_nat.wav,Gujarat,Anand,a21,22.49229,72.69014,NA,NA,4,a21p1_a_1-4,30-10-2019,17:36,NA,Guj_a21_a21p1_a_1_raw.wav; Guj_a21_a21p1_a_2-3_raw.wav; Guj_a21_a21p1_a_4_raw.wav,4
+33,Guj_a21_a21p1_a_6_edt.wav,Guj_a21_a21p1_a_6_edt.wav,Gujarat,Anand,a21,22.49229,72.69014,NA,NA,4,a21p1_a_1-4,30-10-2019,17:36,NA,Guj_a21_a21p1_a_1_raw.wav; Guj_a21_a21p1_a_2-3_raw.wav; Guj_a21_a21p1_a_4_raw.wav,4
+34,Guj_a22_a22g1_1_edt.wav,Guj_a22_a22g1_1_edt.wav,Gujarat,Anand,a22,22.4454,72.6535,NA,70,2,a22g1,05-11-2019,17:11,NA,Guj_A22_a22g1_1_raw.wav,4
+35,Guj_a22_a22g1_2_edt.wav,Guj_a22_a22g1_2_edt.wav,Gujarat,Anand,a22,22.4454,72.6535,NA,70,2,a22g1,05-11-2019,17:11,NA,Guj_A22_a22g1_1_raw.wav,4
+36,Guj_a22_a22g1_a_1_edt.wav,Guj_a22_a22g1_a_1_edt.wav,Gujarat,Anand,a22,22.41655,72.65583,NA,NA,3,a22g1_a_1,28-09-2019,09:25,NA,"Guj_A22_a22g1_a_1_raw, Guj_A22_a22g1_a_2_raw, Guj_A22_a22g1_a_3_raw.wav",5
+37,Guj_a22_a22g1_a_2_edt.wav,Guj_a22_a22g1_a_2_edt.wav,Gujarat,Anand,a22,22.41655,72.65583,NA,NA,3,a22g1_a_1,28-09-2019,09:25,NA,"Guj_A22_a22g1_a_1_raw, Guj_A22_a22g1_a_2_raw, Guj_A22_a22g1_a_3_raw.wav",5
+38,Guj_A22_a22g1_a_3_edt.wav,Guj_A22_a22g1_a_3_edt.wav,Gujarat,Anand,a22,22.41655,72.65583,NA,NA,3,a22g1_a_1,28-09-2019,09:25,NA,"Guj_A22_a22g1_a_1_raw, Guj_A22_a22g1_a_2_raw, Guj_A22_a22g1_a_3_raw.wav",5
+39,Guj_a22_a22g1_edt.wav,Guj_a22_a22g1_edt.wav,Gujarat,Anand,a22,22.44075,72.65229,NA,NA,1,a22g1,21-10-2019,09:35,NA,Guj_A22_a22g1_raw.wav,4
+40,Guj_a22_a22g2_a_1_edt.wav,Guj_a22_a22g2_a_1_edt.wav,Gujarat,Anand,a22,22.43808,72.63822,NA,50,2,a22g1_a_1-2,05-11-2019,18:30,NA,Guj_a22_a22g2_a_1-2_raw.wav,5
+41,Guj_a22_a22g2_a_2_edt.wav,Guj_a22_a22g2_a_2_edt.wav,Gujarat,Anand,a22,22.43808,72.63822,NA,50,2,a22g1_a_1-2,05-11-2019,18:30,NA,Guj_a22_a22g2_a_1-2_raw.wav,5
+42,Guj_a22_a22p1_a_1_edt.wav,Guj_a22_a22p1_a_1_edt.wav,Gujarat,Anand,a22,22.96525,72.58684,NA,60,1,a22p1_a_1,04-11-2019,09:45,NA,Guj_a22_a22p1_a_1_raw.wav,2
+43,Guj_a22_a22p1_edt.wav,Guj_a22_a22p1_edt.wav,Gujarat,Anand,a22,22.45559,72.63675,NA,NA,1,a22p1,21-10-2019,08:11,NA,Guj_A22_a22p1_raw.wav,1
+44,Guj_a23_a23g2_1_edt.wav,Guj_a23_a23g2_1_edt.wav,Gujarat,Anand,a23,22.47249,72.5112,NA,200,1,a23g2,04-11-2019,11:42,NA,Guj_a23_a23g2_1_raw.wav,3
+45,Guj_a23_a23p1_1_edt.wav,Guj_a23_a23p1_1_edt.wav,Gujarat,Anand,a23,22.49018,72.53978,NA,60,2,a23p1,04-11-2019,11:00,NA,Guj_a23_a23p1_1-2_raw.wav,5
+46,Guj_a23_a23p1_2_edt.wav,Guj_a23_a23p1_2_edt.wav,Gujarat,Anand,a23,22.49018,72.53978,NA,60,2,a23p1,04-11-2019,11:00,NA,Guj_a23_a23p1_1-2_raw.wav,5
+47,Guj_a23_a23p1_a_1_edt.wav,Guj_a23_a23p1_a_1_edt.wav,Gujarat,Anand,a23,22.42807,72.56586,NA,55,1,a23p1_a_1,04-11-2019,14:10,NA,Guj_a23_a23p1_a_1_raw.wav,5
+48,Guj_a23_a23p2_a_2_edt.wav,Guj_a23_a23p2_a_2_edt.wav,Gujarat,Anand,a23,22.42222,72.56501,NA,70,2,a23p2_a_1-2,04-11-2019,13:15,NA,Guj_a23_a23p2_a_1-2_raw.wav,4
+49,Guj_a24_a24g1_a_1_edt.wav,Guj_a24_a24g1_a_1_edt.wav,Gujarat,Anand,a24,22.4663,72.48247,NA,NA,1,a24g1_a_1,29-09-2019,09:30,NA,Guj_a24_a24g1_a_1_raw.wav,3
+50,Guj_a24_a24p1_a_1_edt.wav,Guj_a24_a24p1_a_1_edt.wav,Gujarat,Anand,a24,22.43648,72.43982,NA,105,1,a24p1_a_1,03-11-2019,11:05,NA,Guj_a24_a24p1_a_1_raw.wav,2
+51,Guj_a8_a8g2_1_edt.wav,Guj_a8_a8g2_1_edt.wav,Gujarat,Anand,A8,22.62713,72.71688,NA,NA,5,a8g2,19-10-2019,17:31,NA,Guj_A8_a8g2-1_raw.wav; Guj_A8_a8g2-2_raw.wav; Guj_A8_a8g2-3_raw.wav,5
+52,Guj_a8_a8g2_2_edt.wav,Guj_a8_a8g2_2_edt.wav,Gujarat,Anand,A8,22.62713,72.71688,NA,NA,5,a8g2,19-10-2019,17:31,NA,Guj_A8_a8g2-1_raw.wav; Guj_A8_a8g2-2_raw.wav; Guj_A8_a8g2-3_raw.wav,5
+53,Guj_a8_a8g2_3_edt.wav,Guj_a8_a8g2_3_edt.wav,Gujarat,Anand,A8,22.62713,72.71688,NA,NA,5,a8g2,19-10-2019,17:31,NA,Guj_A8_a8g2-1_raw.wav; Guj_A8_a8g2-2_raw.wav; Guj_A8_a8g2-3_raw.wav,5
+54,Guj_a8_a8g2_4_edt.wav,Guj_a8_a8g2_4_edt.wav,Gujarat,Anand,A8,22.62713,72.71688,NA,NA,5,a8g2,19-10-2019,17:31,NA,Guj_A8_a8g2-1_raw.wav; Guj_A8_a8g2-2_raw.wav; Guj_A8_a8g2-3_raw.wav,5
+55,Guj_a8_a8g2_5_edt.wav,Guj_a8_a8g2_5_edt.wav,Gujarat,Anand,A8,22.62713,72.71688,NA,NA,5,a8g2,19-10-2019,17:31,NA,Guj_A8_a8g2-1_raw.wav; Guj_A8_a8g2-2_raw.wav; Guj_A8_a8g2-3_raw.wav,5
+56,Guj_A8_a8p1_a_1_edt.wav,Guj_A8_a8p1_a_1_edt.wav,Gujarat,Anand,a8,22.59178,72.71234,NA,NA,4,a8p1_a,26-09-2019,10:15,NA,Guj_A8_a8p1_a_1&2_raw.wav & Guj_A8_a8p1_a_3&4_raw.wav,5
+57,Guj_A8_a8p1_a_2_edt.wav,Guj_A8_a8p1_a_2_edt.wav,Gujarat,Anand,a8,22.59178,72.71234,NA,NA,4,a8p1_a,26-09-2019,10:15,NA,Guj_A8_a8p1_a_1&2_raw.wav & Guj_A8_a8p1_a_3&4_raw.wav,5
+58,Guj_A8_a8p1_a_3_edt.wav,Guj_A8_a8p1_a_3_edt.wav,Gujarat,Anand,a8,22.59178,72.71234,NA,NA,4,a8p1_a,26-09-2019,10:15,NA,Guj_A8_a8p1_a_1&2_raw.wav & Guj_A8_a8p1_a_3&4_raw.wav,5
+59,Guj_A8_a8p1_a_4_edt.wav,Guj_A8_a8p1_a_4_edt.wav,Gujarat,Anand,a8,22.59178,72.71234,NA,NA,4,a8p1_a,26-09-2019,10:15,NA,Guj_A8_a8p1_a_1&2_raw.wav & Guj_A8_a8p1_a_3&4_raw.wav,5
+60,Guj_a8_a8p1_edt.wav,Guj_a8_a8p1_edt.wav,Gujarat,Anand,a8,22.59496,72.74101,NA,NA,1,a8p1,26-09-2019,07:50,NA,Guj_A8_a8p1_raw.wav,5
+61,Guj_K60_k60p1_edt.wav,Guj_K60_k60p1_edt.wav,Gujarat,Kheda,k60,22.68732,72.66564,NA,NA,1,k60p1,01-10-2019,10:15,NA,Guj_K60_k60p1_raw.wav,3
+62,Guj_K62_k62p1_a_1_edt.wav,Guj_K62_k62p1_a_1_edt.wav,Gujarat,Kheda,k62,22.59595,72.57791,NA,NA,1,k62p1_a_1,25-09-2019,12:17,NA,Guj_K62_k62p1_a_1_raw.wav,5
+63,Guj_K62_k62p2_a_1_edt.wav,Guj_K62_k62p2_a_1_edt.wav,Gujarat,Kheda,k62,22.59595,72.57791,NA,NA,1,k62p2_a_1,25-09-2019,12:22,NA,Guj_K62_k62p2_a_1_raw.wav,1
+64,Guj_K62_k62p4_a_1_edt.wav,Guj_K62_k62p4_a_1_edt.wav,Gujarat,Kheda,k62,22.63186,72.5651,NA,60,2,k62p4_a,02-11-2019,11:15,NA,Guj_K62_k62p4_a_1-2_raw.wav,3
+65,Guj_K62_k62p4_a_2_edt.wav,Guj_K62_k62p4_a_2_edt.wav,Gujarat,Kheda,k62,22.63186,72.5651,NA,60,2,k62p4_a,02-11-2019,11:15,NA,Guj_K62_k62p4_a_1-2_raw.wav,3
+66,Guj_k63_k63g1_1_edt.wav,Guj_k63_k63g1_1_edt.wav,Gujarat,Kheda,k63,22.62851,72.65148,NA,NA,3,k63g1,01-10-2019,09:02,NA,Guj_k63_k63g1-1_raw.wav & Guj_k63_k63g1-2_raw.wav,3
+67,Guj_k63_k63g1_2_edt.wav,Guj_k63_k63g1_2_edt.wav,Gujarat,Kheda,k63,22.62851,72.65148,NA,NA,3,k63g1,01-10-2019,09:02,NA,Guj_k63_k63g1-1_raw.wav & Guj_k63_k63g1-2_raw.wav,3
+68,Guj_K63_k63g1_a_1_edt.wav,Guj_K63_k63g1_a_1_edt.wav,Gujarat,Kheda,k63,22.59184,72.62936,NA,NA,2,k63g1_a_1,23-10-2019,10:15,NA,Guj_K63_k63g1_a_1-2_raw.wav,2
+69,Guj_K63_k63g1_a_2_edt.wav,Guj_K63_k63g1_a_2_edt.wav,Gujarat,Kheda,k63,22.59184,72.62936,NA,NA,2,k63g1_a_1,23-10-2019,10:15,NA,Guj_K63_k63g1_a_1-2_raw.wav,2
+70,Guj_K63_k63p1_a_1_edt.wav,Guj_K63_k63p1_a_1_edt.wav,Gujarat,Kheda,k63,22.65561,72.59263,NA,NA,1,k63p1_a_1,25-09-2019,08:45,NA,Guj_K63_k63p1_a_1_raw.wav,5
+71,Guj_k63_k63p1_edt.wav,Guj_k63_k63p1_edt.wav,Gujarat,Kheda,k63,22.64538,72.62194,NA,NA,1,k63p1,01-10-2019,12:50,NA,Guj_k63_k63p1_raw.wav,5
+72,Guj_k63_k63p2_a_1_edt.wav,Guj_k63_k63p2_a_1_edt.wav,Gujarat,Kheda,k63,22.60329,72.59778,NA,NA,1,k63p2_a_1,25-10-2019,09:20,NA,Guj_k63_k63p2_a_1_raw.wav,3
+73,Guj_k63_k63p3_a_1_edt.wav,Guj_k63_k63p3_a_1_edt.wav,Gujarat,Kheda,k63,22.62188,72.61436,NA,NA,1,k63p3_a_1,25-10-2019,10:10,NA,Guj_k63_k63p3_a_1_raw.wav,2
+74,Guj_k63_k63p3_a_2_edt.wav,Guj_k63_k63p3_a_2_edt.wav,Gujarat,Kheda,k63,22.62061,72.61567,NA,65,1,k63p3_a_1,02-10-2019,09:44,NA,Guj_k63_k63p3_a_2_raw.wav,2
+75,Guj_k63_k63p4_a_1_edt.wav,Guj_k63_k63p4_a_1_edt.wav,Gujarat,Kheda,k63,22.59765,72.58823,NA,120,1,k63p4_a_1,02-10-2019,13:30,NA,Guj_k63_k63p4_a_1_raw.wav,2
+76,Guj_K69_k69g1_a_01_edt.wav,Guj_K69_k69g1_a_01_edt.wav,Gujarat,Kheda,k69,22.57259,72.58837,NA,NA,1,k69g1_a_1,24-09-2019,08:05,NA,Guj_K69_k69g1_a_01_raw.wav,3
+77,Guj_k69_k69g2_a_1_edt.wav,Guj_k69_k69g2_a_1_edt.wav,Gujarat,Kheda,k69,22.57308,72.5957,NA,NA,2,k69g2_a_1,02-10-2019,08:43,NA,Guj_k69_k69g2_a_1_raw.wav & Guj_k69_k69g2_a_2_raw.wav,3
+78,Guj_k69_k69g2_a_2_edt.wav,Guj_k69_k69g2_a_2_edt.wav,Gujarat,Kheda,k69,22.57308,72.5957,NA,NA,2,k69g2_a_1,02-10-2019,08:43,NA,Guj_k69_k69g2_a_1_raw.wav & Guj_k69_k69g2_a_2_raw.wav,3
+79,Guj_K69_k69g3_a_1_edt.wav,Guj_K69_k69g3_a_1_edt.wav,Gujarat,Kheda,k69,22.56791,72.63142,NA,NA,2,k69g3_a_1,23-10-2019,08:10,NA,Guj_K69_k69g3_a_1_raw.wav; Guj_K69_k69g3_a_2_raw.wav,3
+80,Guj_K69_k69g3_a_2_edt.wav,Guj_K69_k69g3_a_2_edt.wav,Gujarat,Kheda,k69,22.56791,72.63142,NA,NA,2,k69g3_a_1,23-10-2019,08:10,NA,Guj_K69_k69g3_a_1_raw.wav; Guj_K69_k69g3_a_2_raw.wav,3
+81,Guj_K69_k69p1_1_edt.wav,Guj_K69_k69p1_1_edt.wav,Gujarat,Kheda,k69,22.57892,72.6203,NA,NA,2,k69p1,24-09-2019,07:40,NA,Guj_K69_k69p1-1_raw.wav & Guj_K69_k69p1-2_raw.wav,2
+82,Guj_K69_k69p1_2_edt.wav,Guj_K69_k69p1_2_edt.wav,Gujarat,Kheda,k69,22.57892,72.6203,NA,NA,2,k69p1,25-09-2019,07:50,NA,Guj_K69_k69p1-1_raw.wav & Guj_K69_k69p1-2_raw.wav,2
+83,har_j1_j1g2_1_edt.wav,har_j1_j1g2_1_edt.wav,Haryana,Jhajjar,r25,28.78221,76.62283,2,85,2,j1g2,07-12-2019,14:30,14:43,har_j1_j1g2_raw.wav,3
+84,har_j1_j1g2_2_edt.wav,har_j1_j1g2_2_edt.wav,Haryana,Jhajjar,r25,28.78221,76.62283,2,85,2,j1g2,07-12-2019,14:30,14:43,har_j1_j1g2_raw.wav,3
+85,har_j10_j10p1_1_edt.wav,har_j10_j10p1_1_edt.wav,Haryana,Jhajjar,j10,28.68945,76.60013,4,95,2,j10p1,10-12-2019,12:00,12:45,har_j10_j10p1_1-2_raw.wav,5
+86,har_j10_j10p1_2_edt.wav,har_j10_j10p1_2_edt.wav,Haryana,Jhajjar,j10,28.68945,76.60013,4,95,2,j10p1,10-12-2019,12:00,12:45,har_j10_j10p1_1-2_raw.wav,5
+87,har_j10_j10p2_3_raw.wav,har_j10_j10p2_3_raw.wav,Haryana,Jhajjar,j10,28.69943,76.60921,4,60,2,j10p2,10-12-2019,13:00,13:30,har_j10_j10p1_1-2_raw.wav,4
+88,har_j11_j11g1_1_edt.wav,har_j11_j11g1_1_edt.wav,Haryana,Jhajjar,j11,28.69245,76.52251,3,70,3,j11g1,10-12-2019,15:15,15:48,har_j11_j11g1_1-3_raw.wav,4
+89,har_j11_j11g1_2_edt.wav,har_j11_j11g1_2_edt.wav,Haryana,Jhajjar,j11,28.69245,76.52251,3,70,3,j11g1,10-12-2019,15:15,15:48,har_j11_j11g1_1-3_raw.wav,4
+90,har_j3_j3g1_edt.wav,har_j3_j3g1_edt.wav,Haryana,Jhajjar,j3,28.74809,76.8316,4,83,1,j3g1,09-12-2019,10:45,11:05,har_j3_j3g1_raw.wav,3.5
+91,har_j4_j4g1_1_edt.wav,har_j4_j4g1_1_edt.wav,Haryana,Jhajjar,j4,28.78725,76.91189,5,65,3,j4g1,09-12-2019,13:50,14.4,har_j4_j4g1_1-2_raw.wav & har_j4_j4g1_3_raw.wav,4
+92,har_j4_j4g1_2_edt.wav,har_j4_j4g1_2_edt.wav,Haryana,Jhajjar,j4,28.78725,76.91189,5,65,3,j4g1,09-12-2019,13:50,14.4,har_j4_j4g1_1-2_raw.wav & har_j4_j4g1_3_raw.wav,4
+93,har_j4_j4g1_3_edt.wav,har_j4_j4g1_3_edt.wav,Haryana,Jhajjar,j4,28.78725,76.91189,5,65,3,j4g1,09-12-2019,13:50,14.4,har_j4_j4g1_1-2_raw.wav & har_j4_j4g1_3_raw.wav,4
+94,har_j8_j8g1_1_edt.wav,har_j8_j8g1_1_edt.wav,Haryana,Jhajjar,j8,28.67364,76.82285,2,33,2,j8g1,05-12-2019,15:45,16:05,har_j8_j8g1_1-2_raw.wav,4
+95,har_j8_j8g1_2_edt.wav,har_j8_j8g1_2_edt.wav,Haryana,Jhajjar,j8,28.67364,76.82285,2,33,2,j8g1,05-12-2019,15:45,16:05,har_j8_j8g1_1-2_raw.wav,4
+96,har_j8_j8g2_1_edt.wav,har_j8_j8g2_1_edt.wav,Haryana,Jhajjar,j8,28.73176,76.78503,5,65,1,"j8g2,j8g1_a",06-12-2019,16:30,17:06,har_j8_j8g2_j8g1_a_3_raw.wav & har_j8_j8g2_duet_alarm_flight_raw.wav,4
+97,har_j8_j8g2_2_edt.wav,har_j8_j8g2_2_edt.wav,Haryana,Jhajjar,j8,28.73176,76.78503,5,65,1,"j8g2,j8g1_a",06-12-2019,16:30,17:06,har_j8_j8g2_j8g1_a_3_raw.wav & har_j8_j8g2_duet_alarm_flight_raw.wav,4
+98,har_j8_j8p1_1_edt.wav,har_j8_j8p1_1_edt.wav,Haryana,Jhajjar,j8,28.67889,76.79206,5,65,2,j8p1_,05-12-2019,16:30,16:56,har_j8_j8p1_1-2_raw.wav,4
+99,har_j8_j8p1_2_edt.wav,har_j8_j8p1_2_edt.wav,Haryana,Jhajjar,j8,28.67889,76.79206,5,65,2,j8p1_,05-12-2019,16:30,16:56,har_j8_j8p1_1-2_raw.wav,4
+100,har_j8_j8p1_a_edt.wav,har_j8_j8p1_a_edt.wav,Haryana,Jhajjar,j8,28.72713,76.82381,5,120,2,j8p1_a,04-12-2019,15:10,15:41,har_j8_j8p1_a_raw.wav,3.5
+101,har_j8_j8p3_a_2_edt.wav,har_j8_j8p3_a_2_edt.wav,Haryana,Jhajjar,j8,28.70465,76.78028,3,70,2,j8p3_a_2,06-12-2019,13:10,13:45,har_j8_j8p3_a_2_raw.wav,4
+102,har_r18_r18g1_1_edt.wav,har_r18_r18g1_1_edt.wav,Haryana,Rohtak,r18,28.84708,76.59398,3,95,2,r18g1,18-12-2019,15:30,15:50,har_r18_r18g1_1-2_raw.wav,5
+103,har_r18_r18g1_2_edt.wav,har_r18_r18g1_2_edt.wav,Haryana,Rohtak,r18,28.84708,76.59398,3,95,2,r18g1,18-12-2019,15:30,15:50,har_r18_r18g1_1-2_raw.wav,5
+104,har_r18_r18g2_1_edt.wav,har_r18_r18g2_1_edt.wav,Haryana,Rohtak,r18,28.91001,76.65783,3,90,3,r18g2,20-12-2019,13:20,14:00,har_r18_r18g1-2_1_raw,3.5
+105,har_r18_r18g3_1_edt.wav,har_r18_r18g3_1_edt.wav,Haryana,Rohtak,r18,28.91223,76.66002,5,80,2,r18g3,20-12-2019,13:20,14:25,har_r18_r18g1-2_1_raw & har_r18_r18g1-2_2_raw.,4
+106,har_r18_r18g3_2_edt.wav,har_r18_r18g3_2_edt.wav,Haryana,Rohtak,r18,28.91223,76.66002,5,80,2,r18g3,20-12-2019,13:20,14:25,har_r18_r18g1-2_1_raw & har_r18_r18g1-2_2_raw.,4
+107,har_r18_r18g3_3_edt.wav,har_r18_r18g3_3_edt.wav,Haryana,Rohtak,r18,28.91223,76.66002,5,80,2,r18g3,20-12-2019,13:20,14:25,har_r18_r18g1-2_1_raw & har_r18_r18g1-2_2_raw.,4
+108,har_r18_r18g4_1_edt.wav,har_r18_r18g4_1_edt.wav,Haryana,Rohtak,r18,28.85623,76.62089,2,85,3,r18g4,19-12-2019,16:00,16:25,har_r18_r18g4_1-3_raw.wav,4
+109,har_r18_r18g4_2_edt.wav,har_r18_r18g4_2_edt.wav,Haryana,Rohtak,r18,28.85623,76.62089,2,85,3,r18g4,19-12-2019,16:00,16:25,har_r18_r18g4_1-3_raw.wav,4
+110,har_r18_r18g4_3_edt.wav,har_r18_r18g4_3_edt.wav,Haryana,Rohtak,r18,28.85623,76.62089,2,85,3,r18g4,19-12-2019,16:00,16:25,har_r18_r18g4_1-3_raw.wav,4
+111,har_r23_r23p1_1_edt.wav,har_r23_r23p1_1_edt.wav,Haryana,Rohtak,r23,28.74893,76.77529,5,45,2,r23p1,21-12-2019,13:10,14:10,har_r23_r23p1_raw.wav,3
+112,har_r23_r23p1_2_edt.wav,har_r23_r23p1_2_edt.wav,Haryana,Rohtak,r23,28.74893,76.77529,5,45,2,r23p1,21-12-2019,13:10,14:10,har_r23_r23p1_raw.wav,3
+113,har_r24_r24g1_edt.wav,har_r24_r24g1_edt.wav,Haryana,Rohtak,r24,28.80162,76.72588,4,80,3,r24g1,30-01-2020,12:00,12:53,har_r24_r24g1_raw.wav,3.5
+114,har_r25_r25g2_1_edt.wav,har_r25_r25g2_1_edt.wav,Haryana,Rohtak,r25,28.83469,76.58141,4,90,2,r25g2,18-12-2019,14:35,15:05,har_r25_r25g2_raw.wav,4
+115,har_r25_r25g2_2_edt.wav,har_r25_r25g2_2_edt.wav,Haryana,Rohtak,r25,28.83469,76.58141,4,90,2,r25g2,18-12-2019,14:35,15:05,har_r25_r25g2_raw.wav,4
+116,har_r25_r25g3_edt.wav,har_r25_r25g3_edt.wav,Haryana,Rohtak,r25,28.83628,76.5799,1,100,3,r25g3,18-12-2019,14:01,14:29,har_r25_r25g3_raw.wav,3
+117,har_r25_r25g4_2_edt.wav,har_r25_r25g4_2_edt.wav,Haryana,Rohtak,r25,28.82168,76.58124,6,100,4,r25g4,18-12-2019,13:00,13:55,har_r25_r25g4_1_raw & har_r25_r25g4_2_raw.wav,3.5
+118,har_r25_r25g5_1_edt.wav,har_r25_r25g5_1_edt.wav,Haryana,Rohtak,r25,28.74584,76.58505,2,100,4,r25g5,18-12-2019,11:35,12:05,har_r25_r25g5_1-2_raw.wav,4
+119,har_r25_r25g5_2_edt.wav,har_r25_r25g5_2_edt.wav,Haryana,Rohtak,r25,28.74584,76.58505,2,100,4,r25g5,18-12-2019,11:35,12:05,har_r25_r25g5_1-2_raw.wav,4
+120,har_r25_r25g6_1_edt.wav,har_r25_r25g6_1_edt.wav,Haryana,Rohtak,r25,28.76402,76.59611,5,81,3,r25g6_trio,18-12-2019,10:45,11:07,har_r25_r25g6_raw.wav & har_r25_r25g6_triad_1_raw.wav & har_r25_r25g6_triad_2_raw.wav,4
+121,har_r25_r25p1_1_edt.wav,har_r25_r25p1_1_edt.wav,Haryana,Rohtak,r25,28.82595,76.6208,1,82,2,r25p1,19-12-2019,14:20,14:52,har_r25_r25p1_1_raw.wav,4.5
+122,har_r25_r25p2_1_edt.wav,har_r25_r25p2_1_edt.wav,Haryana,Rohtak,r25,28.78686,76.5987,5,85,2,r25p2,19-12-2019,14:06,14:28,har_r25_r25p2_1_raw & har_r25_r25p2_2_raw.wav,3.5
+123,har_r25_r25p3_edt.wav,har_r25_r25p3_edt.wav,Haryana,Rohtak,r25,28.80967,76.63666,1,100,2,r25p3,28-01-2020,15:58,16:04,har_r25_r25p3_raw.wav,5
+124,har_r6_r6p1_1_edt.wav,har_r6_r6p1_1_edt.wav,Haryana,Rohtak,r6,28.94554,76.76627,5,80,4,r6p1,24-12-2019,16:25,16:50,har_r6_r6p1_1-3_raw.wav,5
+125,har_r6_r6p2_1_edt.wav,har_r6_r6p2_1_edt.wav,Haryana,Rohtak,r6,28.94285,76.77246,4,95,3,r6p2,24-12-2019,15:55,16:12,har_r6_r6p2_raw.wav,3.5
+126,har_r6_r6p2_2_edt.wav,har_r6_r6p2_2_edt.wav,Haryana,Rohtak,r6,28.94285,76.77246,4,95,3,r6p2,24-12-2019,15:55,16:12,har_r6_r6p2_raw.wav,3.5
+127,har_r6_r6p3_1_edt.wav,har_r6_r6p3_1_edt.wav,Haryana,Rohtak,r6,28.96341,76.76052,3,85,3,r6p3,24-12-2019,15:05,15:35,har_r6_r6p3_raw.wav,4
+128,har_r6_r6p3_3_edt.wav,har_r6_r6p3_3_edt.wav,Haryana,Rohtak,r6,28.96341,76.76052,3,85,3,r6p3,24-12-2019,15:05,15:35,har_r6_r6p3_raw.wav,4
+129,har_r6_r6p3_4_edt.wav,har_r6_r6p3_4_edt.wav,Haryana,Rohtak,r6,28.96341,76.76052,3,85,3,r6p3,24-12-2019,15:05,15:35,har_r6_r6p3_raw.wav,4
+130,har_r7_r7g1_a_edt.wav,har_r7_r7g1_a_edt.wav,Haryana,Rohtak,r7,28.96708,76.69046,4,70,1,r7g1_a,29-01-2020,13:15,13:40,har_r7_r7g1_a_raw.wav,1.5
+131,har_r7_r7g1_newpair_edt.wav,har_r7_r7g1_newpair_edt.wav,Haryana,Rohtak,r7,28.94215,76.69007,3,95,1,r7g1_newpair,23-12-2019,16:00,16:15,har_r7_r7g1_new_raw.wav,4.5
+132,har_r7_r7g2_1_edt.wav,har_r7_r7g2_1_edt.wav,Haryana,Rohtak,r7,28.93495,76.67902,4,105,1,r7g2,23-12-2019,15:15,15:35,har_r7_r7g2_raw.wav,3.5
+133,har_r7_r7g2_2_edt.wav,har_r7_r7g2_2_edt.wav,Haryana,Rohtak,r7,28.93495,76.67902,4,105,1,r7g2,23-12-2019,15:15,15:35,har_r7_r7g2_raw.wav,3.5
+134,har_r7_r7g2_a_1_edt.wav,har_r7_r7g2_a_1_edt.wav,Haryana,Rohtak,r7,28.97037,76.6898,2,110,2,r7g2_a,29-01-2020,13:55,14:10,har_r7_r7g2_a_raw.wav,4
+135,har_r7_r7g2_a_2_edt.wav,har_r7_r7g2_a_2_edt.wav,Haryana,Rohtak,r7,28.97037,76.6898,2,110,2,r7g2_a,29-01-2020,13:55,14:10,har_r7_r7g2_a_raw.wav,4
+136,har_r7_r7g3_1_edt.wav,har_r7_r7g3_1_edt.wav,Haryana,Rohtak,r7,28.91947,76.67234,3,100,2,r7g3,23-12-2019,14:15,14:45,har_r7_r7g3_1-2_raw.wav,4
+137,har_r7_r7g3_2_edt.wav,har_r7_r7g3_2_edt.wav,Haryana,Rohtak,r7,28.91947,76.67234,3,100,2,r7g3,23-12-2019,14:15,14:45,har_r7_r7g3_1-2_raw.wav,4
+138,har_r7_r7g4_1_edt.wav,har_r7_r7g4_1_edt.wav,Haryana,Rohtak,r7,28.92276,76.67909,5,100,1,r7g4,23-12-2019,13:50,14:10,har_r7_r7g4_raw.wav,5
+139,har_r7_r7p1_edt.wav,har_r7_r7p1_edt.wav,Haryana,Rohtak,r7,28.97328,76.70991,2,100,2,r7p1,24-12-2019,13:12,13:28,har_r7_r7p1_raw.wav,3.5
+140,har_r7_r7p2_edt.wav,har_r7_r7p2_edt.wav,Haryana,Rohtak,r7,28.98356,76.70211,1,102,2,r7p2,24-12-2019,12:25,12:45,har_r7_r7p2_raw.wav,4
+141,har_r8_r8p1_edt.wav,har_r8_r8p1_edt.wav,Haryana,Rohtak,r8,28.92171,76.63424,5,80,4,r8p1,20-12-2019,16:40,17:39,har_r8_r8p1_raw.wav,3
+142,up_e10_e10p1_edt.wav,up_e10_e10p1_edt.wav,UP,Etawah,e9,26.64961,79.19183,3,50,2,e10p1,22-02-2020,15:40,15:58,up_e10_e10p1_raw.wav,5
+143,up_e14_e14p1_1_edt.wav,up_e14_e14p1_1_edt.wav,UP,Etawah,e14,26.69749,79.20437,2,75,2,e14p1,22-02-2020,11:15,11:34,up_e14_e14p1_raw.wav,5
+144,up_e14_e14p1_2_edt.wav,up_e14_e14p1_2_edt.wav,UP,Etawah,e14,26.69749,79.20437,2,75,2,e14p1,22-02-2020,11:15,11:34,up_e14_e14p1_raw.wav,5
+145,up_e15_e15g1_edt.wav,up_e15_e15g1_edt.wav,UP,Etawah,e15,26.69595,79.09981,2,62,1,e15g1,22-02-2020,08:32,08:42,up_e15_e15g1_raw.wav,4.5
+146,up_e15_e15g2_edt.wav,up_e15_e15g2_edt.wav,UP,Etawah,e15,26.67592,79.11894,1,45,2,e15g2,22-02-2020,09:22,09:32,up_e15_e15g2_raw.wav,5
+147,up_e15_e15p1_1_edt.wav,up_e15_e15p1_1_edt.wav,UP,Etawah,e15,26.68374,79.13963,1,122,1,e15p1,22-02-2020,09:45,10:00,up_e15_e15p1_raw.wav,2
+148,up_e15_e15p1_2_edt.wav,up_e15_e15p1_2_edt.wav,UP,Etawah,e15,26.68374,79.13963,1,122,1,e15p1,22-02-2020,09:45,10:00,up_e15_e15p1_raw.wav,2
+149,up_e19_e19g1_edt.wav,up_e19_e19g1_edt.wav,UP,Etawah,e19,26.75666,79.29619,1,60,1,e24g1,21-02-2020,11:20,11:28,up_e19_e19g1_raw.wav,3
+150,up_e19_e19g2_1_edt.wav,up_e19_e19g2_1_edt.wav,UP,Etawah,e19,26.75307,79.3216,1,45,3,e19g2,21-02-2020,11:58,12:06,up_e19_e19g2_raw.wav,4.5
+151,up_e19_e19g2_2_edt.wav,up_e19_e19g2_2_edt.wav,UP,Etawah,e19,26.75307,79.3216,1,45,3,e19g2,21-02-2020,11:58,12:06,up_e19_e19g2_raw.wav,4.5
+152,up_e19_e19p3_edt.wav,up_e19_e19p3_edt.wav,UP,Etawah,e19,26.7621,79.26873,2,45,1,e19p3,21-02-2020,13:30,13:48,up_e19_e19p3_raw.wav,4
+153,up_e21_e21p1_edt.wav,up_e21_e21p1_edt.wav,UP,Etawah,e21,26.82667,79.13841,4,38,1,e21p1,19-02-2020,15:50,16:11,up_e21_e21p1_raw.wav,5
+154,up_e21_e21p2_1_edt.wav,up_e21_e21p2_1_edt.wav,UP,Etawah,e21,26.78659,79.08451,1,63,4,e21p2,21-02-2020,08:02,08:22,"up_e21_e21p2_raw.wav, up_e21_e21p3_e21p2_raw",2.5
+155,up_e21_e21p2_3_edt.wav,up_e21_e21p2_3_edt.wav,UP,Etawah,e21,26.78659,79.08451,1,63,4,e21p2,21-02-2020,08:02,08:22,"up_e21_e21p2_raw.wav, up_e21_e21p3_e21p2_raw",2.5
+156,up_e21_e21p4_edt.wav,up_e21_e21p4_edt.wav,UP,Etawah,e21,26.80956,79.15409,2,63,2,e21p4,21-02-2020,08:58,09:10,up_e21_e21p4_raw.wav,3
+157,up_e22_e22g1_1_edt.wav,up_e22_e22g1_1_edt.wav,UP,Etawah,e22,26.78175,79.07241,1,45,3,e22g1,21-02-2020,15:00,15:17,up_e22_e22g1_raw.wav,5
+158,up_e22_e22g1_2_edt.wav,up_e22_e22g1_2_edt.wav,UP,Etawah,e22,26.78175,79.07241,1,45,3,e22g1,21-02-2020,15:00,15:17,up_e22_e22g1_raw.wav,5
+159,up_e22_e22g1_3_edt.wav,up_e22_e22g1_3_edt.wav,UP,Etawah,e22,26.78175,79.07241,NA,NA,2,e22g1,21-02-2020,15:00,15:17,up_e22_e22g1_raw.wav,5
+160,up_e22_e22g2_edt.wav,up_e22_e22g2_edt.wav,UP,Etawah,e22,26.78411,79.0698,2,45,0,e22g2,21-02-2020,15:24,15:39,up_e22_e22g2_raw.wav,2.5
+161,up_e26_e26g1_1_edt.wav,up_e26_e26g1_1_edt.wav,UP,Etawah,e26,26.85916,79.26647,2,69,2,e26g1,18-02-2020,10:10,10:34,up_e26_e26g1_raw.wav & up_e26_e26g1_2_raw.wav,3
+162,up_e26_e26g2_edt.wav,up_e26_e26g2_edt.wav,UP,Etawah,e26,26.89422,79.26179,4,45,1,e26g2,18-02-2020,14:30,14:47,up_e26_e26g2_raw.wav,5
+163,up_e27_e27p1_1_edt.wav,up_e27_e27p1_1_edt.wav,UP,Etawah,e27,26.90218,79.17763,2,53,2,e27p1,18-02-2020,09:02,09:11,up_e27_e27p1_raw.wav,4
+164,up_e27_e27p1_2_edt.wav,up_e27_e27p1_2_edt.wav,UP,Etawah,e27,26.90218,79.17763,2,53,2,e27p1,18-02-2020,09:02,09:11,up_e27_e27p1_raw.wav,4
+165,up_e27_e27p10_edt.wav,up_e27_e27p10_edt.wav,UP,Etawah,e27,26.85603,79.16426,3,36,1,e27p10,20-02-2020,12:30,12:39,up_e27_e27p10_raw.wav,3.5
+166,up_e27_e27p2_edt.wav,up_e27_e27p2_edt.wav,UP,Etawah,e27,26.8977,79.21507,3,55,1,e27p2,18-02-2020,09:25,09:40,up_e27_e27p2_raw.wav,1.5
+167,up_e27_e27p4_edt.wav,up_e27_e27p4_edt.wav,UP,Etawah,e27,26.86612,79.18679,3,45,1,e27p4,20-02-2020,10:15,10:37,up_e27_e27p4_raw.wav,5
+168,up_e27_e27p9_edt.wav,up_e27_e27p9_edt.wav,UP,Etawah,e27,26.86951,79.17493,2,36,1,e27p9,20-02-2020,12:15,12:21,up_e27_e27p9_raw.wav,5
+169,up_e28_e28g1_edt.wav,up_e28_e28g1_edt.wav,UP,Etawah,e28,26.88256,79.09725,1,58,1,e28g1,17-02-2020,12:15,12:29,up_e28_e28g1_raw.wav,5
+170,up_e28_e28g2_edt.wav,up_e28_e28g2_edt.wav,UP,Etawah,e28,26.87526,79.09857,2,72,2,e28g2,17-02-2020,12:39,12:50,up_e28_e28g2_raw.wav,5
+171,up_e28_e28g5_1_edt.wav,up_e28_e28g5_1_edt.wav,UP,Etawah,e28,26.89405,79.10427,1,69,1,e28g5,23-02-2020,10:45,11:05,up_e28_e28g5_raw.wav,5
+172,up_e28_e28g5_2_edt.wav,up_e28_e28g5_2_edt.wav,UP,Etawah,e28,26.89405,79.10427,1,69,1,e28g5,23-02-2020,10:45,11:05,up_e28_e28g5_raw.wav,5
+173,up_e28_e28g6_edt.wav,up_e28_e28g6_edt.wav,UP,Etawah,e28,26.89606,79.10466,NA,NA,1,e28g6,23-02-2020,11:10,11:25,up_e28_e28g5_e28g6_raw.wav,4
+174,up_e28_e28g7_edt.wav,up_e28_e28g7_edt.wav,UP,Etawah,e28,26.89812,79.09348,5,49,1,e28g7,23-02-2020,10:05,10:36,up_e28_e28g7_raw.wav,2.5
+175,up_e29_e29g1_edt.wav,up_e29_e29g1_edt.wav,UP,Etawah,e29,26.92863,79.04592,3,73,1,e29g1,23-02-2020,09:18,09:30,up_e29_e29g1_raw.wav,4
+176,up_e9_e9p1_1_edt.wav,up_e9_e9p1_1_edt.wav,UP,Etawah,e9,26.6594,79.29417,1,49,4,e9p1,22-02-2020,13:35,14:05,"up_e9_e9p1_e9p2_1.wav, up_e9_e9p1_e9p2_2.wav, up_e9_e9p1_e9p2_3.wav",4
+177,up_e9_e9p1_2_edt.wav,up_e9_e9p1_2_edt.wav,UP,Etawah,e9,26.6594,79.29417,1,49,4,e9p1,22-02-2020,13:35,14:05,"up_e9_e9p1_e9p2_1.wav, up_e9_e9p1_e9p2_2.wav, up_e9_e9p1_e9p2_3.wav",4
+178,up_e9_e9p1_3_edt.wav,up_e9_e9p1_3_edt.wav,UP,Etawah,e9,26.6594,79.29417,1,49,4,e9p1,22-02-2020,13:35,14:05,"up_e9_e9p1_e9p2_1.wav, up_e9_e9p1_e9p2_2.wav, up_e9_e9p1_e9p2_3.wav",4
+179,up_e9_e9p1_4_edt.wav,up_e9_e9p1_4_edt.wav,UP,Etawah,e9,26.6594,79.29417,1,49,4,e9p1,22-02-2020,13:35,14:05,"up_e9_e9p1_e9p2_1.wav, up_e9_e9p1_e9p2_2.wav, up_e9_e9p1_e9p2_3.wav",4
+180,up_e9_e9p2_1_edt.wav,up_e9_e9p2_1_edt.wav,UP,Etawah,e9,26.65604,79.29961,1,80,5,e9p2,22-02-2020,13:35,14:05,"up_e9_e9p1_e9p2_1.wav, up_e9_e9p1_e9p2_2.wav, up_e9_e9p1_e9p2_3.wav",4
+181,up_e9_e9p2_4_edt.wav,up_e9_e9p2_4_edt.wav,UP,Etawah,e9,26.65604,79.29961,1,80,5,e9p2,22-02-2020,13:35,14:05,"up_e9_e9p1_e9p2_1.wav, up_e9_e9p1_e9p2_2.wav, up_e9_e9p1_e9p2_3.wav",4
+182,up_e9_e9p2_5_edt.wav,up_e9_e9p2_5_edt.wav,UP,Etawah,e9,26.65604,79.29961,1,80,5,e9p2,22-02-2020,13:35,14:05,"up_e9_e9p1_e9p2_1.wav, up_e9_e9p1_e9p2_2.wav, up_e9_e9p1_e9p2_3.wav",4
+183,up_e9_e9p3_edt.wav,up_e9_e9p3_edt.wav,UP,Etawah,e9,26.66858,79.29468,2,61,2,e9p3,22-02-2020,13:00,13:25,up_e9_e9p3_raw.wav,3
+184,up_e9_e9p4_edt.wav,up_e9_e9p4_edt.wav,UP,Etawah,e9,26.63942,79.26701,1,61,1,e9p4,22-02-2020,14:50,15:06,up_e9_e9p4_raw.wav,4.5
+185,up_em3_em3g1_edt.wav,up_em3_em3g1_edt.wav,UP,Etawah,em3,26.95985,79.24472,1,57,1,em3g1,18-02-2020,12:16,12:26,up_em3_em3g1_raw.wav,5
+186,up_em3_em3g4_edt.wav,up_em3_em3g4_edt.wav,UP,Etawah,em3,26.96133,79.2007,1,35,1,em3g4,19-02-2020,13:15,13:35,up_em3_em3g4_raw.wav,4.5
+187,up_em3_em3p2_edt.wav,up_em3_em3p2_edt.wav,UP,Etawah,em3,26.9654,79.20509,2,45,2,em3p2,23-02-2020,13:45,13:55,up_em3_em3p2_raw.wav,5
+188,up_em4_em4p1_edt.wav,up_em4_em4p1_edt.wav,UP,Etawah,em4,27.01187,79.07318,2,61,2,em4p1,17-02-2020,14:50,14:57,up_em4_em4p1_raw.wav,4
+189,up_em4_em4p3_edt.wav,up_em4_em4p3_edt.wav,UP,Etawah,em4,26.95373,79.12323,2,56,1,em4p3,19-02-2020,14:45,14:56,up_em4_em4p3_raw.wav,5
+190,up_em5_em5p1_edt.wav,up_em5_em5p1_edt.wav,UP,Etawah,em5,27.00796,79.02967,2,51,2,em5p1,17-02-2020,13:45,13:59,up_em5_em5p1_raw.wav,5
+191,up_m4_m4g1_edt.wav,up_m4_m4g1_edt.wav,UP,Etawah,m4,27.02197,79.1176,3,51,1,m4g1,19-02-2020,11:30,11:45,up_m4_m4g1_raw.wav,2
+192,up_m4_m4g3_1_edt.wav,up_m4_m4g3_1_edt.wav,UP,Etawah,m4,27.01722,79.08944,1,49,3,m4g3,23-02-2020,15:32,15:45,up_m4_m4g3_raw.wav,5
+193,up_m4_m4g3_2_edt.wav,up_m4_m4g3_2_edt.wav,UP,Etawah,m4,27.01722,79.08944,1,49,3,m4g3,23-02-2020,15:32,15:45,up_m4_m4g3_raw.wav,5
+194,up_m4_m4g4_edt.wav,up_m4_m4g4_edt.wav,UP,Etawah,m4,27.02218,79.1164,3,65,1,m4g4,23-02-2020,14:42,15:00,up_m4_m4g4_raw.wav,3.5
+195,up_m6_m6g1_edt.wav,up_m6_m6g1_edt.wav,UP,Etawah,m6,27.00515,78.99404,4,51,1,m6g1,19-02-2020,09:30,09:44,up_m6_m6g1_raw.wav,3.5
+196,UP_u67_u67g1_a_2_1_edt.wav,UP_u67_u67g1_a_2_1_edt.wav,UP,Unnao,u67,26.26641,80.6668,1,60,2,u67g1_a_2,15-11-2019,11:17,11:30,UP_u67_u67g1_a_2_raw.wav,5
+197,UP_u67_u67g1_a_2_2_edt.wav,UP_u67_u67g1_a_2_2_edt.wav,UP,Unnao,u67,26.26641,80.6668,1,60,2,u67g1_a_2,15-11-2019,11:17,11:30,UP_u67_u67g1_a_2_raw.wav,5
+198,UP_u68_u68p1_a_2_1_edt.wav,UP_u68_u68p1_a_2_1_edt.wav,UP,Unnao,u68,26.26034,80.76613,2,100,2,u68p1_a_2,14-11-2019,08:55,09:15,UP_u68_u68p1_a_2_raw.wav,5
+199,UP_u68_u68p1_a_2_2_edt.wav,UP_u68_u68p1_a_2_2_edt.wav,UP,Unnao,u68,26.26034,80.76613,2,100,2,u68p1_a_2,14-11-2019,08:55,09:15,UP_u68_u68p1_a_2_raw.wav,5
+200,UP_u68_u68p2_a_2_1_edt.wav,UP_u68_u68p2_a_2_1_edt.wav,UP,Unnao,u68,26.27923,80.76792,2,100,2,u68p2_a_2,14-11-2019,09:34,09:40,UP_u68_u68p2_a_2_raw.wav,5
+201,UP_u68_u68p2_a_2_2_edt.wav,UP_u68_u68p2_a_2_2_edt.wav,UP,Unnao,u68,26.27923,80.76792,2,100,2,u68p2_a_2,14-11-2019,09:34,09:40,UP_u68_u68p2_a_2_raw.wav,5
+202,UP_u70_u70g1_a_1_edt.wav,UP_u70_u70g1_a_1_edt.wav,UP,Unnao,u70,26.22653,80.82029,4,70,2,u70g1_a,16-11-2019,14:55,15:35,UP_u70_u70g1_a_1_raw.wav,4
+203,UP_u70_u70p1_1_edt.wav,UP_u70_u70p1_1_edt.wav,UP,Unnao,u70,26.23467,80.82664,1,65,2,u70p1,17-11-2019,09:30,09:40,UP_u70_u70p1_raw.wav,5
+204,UP_u70_u70p1_2_edt.wav,UP_u70_u70p1_2_edt.wav,UP,Unnao,u70,26.23467,80.82664,1,65,2,u70p1,17-11-2019,09:30,09:40,UP_u70_u70p1_raw.wav,5
+205,UP_u70_u70p1_a_1_edt.wav,UP_u70_u70p1_a_1_edt.wav,UP,Unnao,u70,26.23067,80.75891,1,25,1,u70p1_a_1,13-11-2019,08:20,08:25,UP_u70_u70p1_a_1_raw.wav,4
+206,UP_u70_u70p2_a_2_1_edt.wav,UP_u70_u70p2_a_2_1_edt.wav,UP,Unnao,u70,26.18597,80.80552,1,70,2,u70p2_a_2,13-11-2019,10:58,11:05,UP_u70_u70p2_a_2_raw.wav,5
+207,UP_u70_u70p2_a_2_2_edt.wav,UP_u70_u70p2_a_2_2_edt.wav,UP,Unnao,u70,26.18597,80.80552,1,70,2,u70p2_a_2,13-11-2019,10:58,11:05,UP_u70_u70p2_a_2_raw.wav,5
+208,UP_u70_u70p2_edt.wav,UP_u70_u70p2_edt.wav,UP,Unnao,u70,26.23803,80.82444,2,65,1,u70p2,17-11-2019,09:55,10:02,UP_u70_u70p2_raw.wav,3
+209,UP_u70_u70p3_edt.wav,UP_u70_u70p3_edt.wav,UP,Unnao,u70,26.24236,80.82022,4,40,2,u70p3_a,17-11-2019,10:35,10:53,UP_u70_u70p3_u70p4_1_raw.wav,2
+210,UP_u70_u70p6_a_edt.wav,UP_u70_u70p6_a_edt.wav,UP,Unnao,u70,26.24011,80.78658,2,55,2,u70p6_a,17-11-2019,12:07,12:26,UP_u70_u70p6_a_raw.wav,5
+211,UP_u71_u71g1_edt.wav,UP_u71_u71g1_edt.wav,UP,Unnao,u71,26.23017,80.74759,3,40,1,u71g1,15-11-2019,09:00,09:30,UP_u71_u71g1_raw.wav,4
+212,UP_u71_u71g2_a_2_1_edt.wav,UP_u71_u71g2_a_2_1_edt.wav,UP,Unnao,u71,26.22792,80.69025,4,40,3,u71g2_a_2,16-11-2019,10:30,11:16,UP_u71_u71g2_a_2_raw.wav,5
+213,UP_u71_u71g2_a_2_2_edt.wav,UP_u71_u71g2_a_2_2_edt.wav,UP,Unnao,u71,26.22792,80.69025,4,40,3,u71g2_a_2,16-11-2019,10:30,11:16,UP_u71_u71g2_a_2_raw.wav,5
+214,UP_u71_u71g2_edt.wav,UP_u71_u71g2_edt.wav,UP,Unnao,u71,26.23541,80.74253,1,70,1,u71g2,15-11-2019,09:34,09:47,UP_u71_u71g2_raw.wav,4
+215,UP_u71_u71p1_edt.wav,UP_u71_u71p1_edt.wav,UP,Unnao,u71,26.25526,80.72171,1,40,1,u71p1,15-11-2019,13:55,14:05,UP_u71_u71p1_raw.wav,5
